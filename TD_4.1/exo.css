@@ -1,0 +1,10 @@
+.divD {
+    float: left;
+    color: beige;
+    width:100px;
+    height:100px;
+    background-color: rgb(165, 42, 132);
+    margin-right: 25px;
+    margin-top: 300px;
+    margin-left: 100px;
+}
