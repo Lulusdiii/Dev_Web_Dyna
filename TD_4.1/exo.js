@@ -6,6 +6,7 @@ Madiv.addEventListener("click", UneProcedureQuiChangeLeText);
 
 Madiv = document.getElementById("Methode3");
 Madiv.addEventListener("mouseover", UneProcedureQuiSurvole);
+Madiv.addEventListener("mouseout", UneProcedureQuiCache);
 
 Madiv = document.getElementById("Methode4");
 Madiv.addEventListener("keydown", UneProcedureQuiEcrit);
@@ -24,5 +25,11 @@ function UneProcedureQuiChangeLeText(evenement) {
 function UneProcedureQuiSurvole(evenement) {
     compteur2++;
     evenement.target.innerHTML="On m'a survolé"+compteur2+" fois";
+    evenement.target.style.visibility = "hidden";
+}
+
+function UneProcedureQuiCache(evenement) {
+    evenement.target.style.visibility = "visible";
+    evenement.target.innerHTML = "Survole moi dessus";
 }
 
