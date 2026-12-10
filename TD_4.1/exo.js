@@ -18,6 +18,7 @@ function UneProcedureQuiEcrit(evenement) {
 function UneProcedureQuiChangeLeText(evenement) {
     compteur++;
     evenement.target.innerHTML="On m'a cliqué dessus"+compteur+" fois";
+    evenement.target.className = "divD divClique";
 }
 
 function UneProcedureQuiSurvole(evenement) {
